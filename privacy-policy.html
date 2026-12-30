@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#03050c">
+<title>STREET JIN — 개인정보처리방침 · Privacy Policy · Chính sách quyền riêng tư</title>
+<meta name="description" content="Privacy Policy for STREET JIN (개인정보처리방침 / Chính sách quyền riêng tư). The game runs 100% on-device: no data collection, no accounts, no ads, no tracking, no real-money payments.">
+<style>
+  :root{
+    --ink:#0b1530; --ink-soft:#3c4a66; --line:#dbe3f2; --bg:#f4f7fc; --card:#ffffff;
+    --cyan:#0ea5e9; --cyan-ink:#0369a1; --amber:#f59e0b; --amber-ink:#92400e;
+    --navy:#050b1c; --navy2:#0d1a3d;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Noto Sans CJK KR","Noto Sans","Helvetica Neue",Arial,sans-serif;
+    font-size:16.5px; line-height:1.72; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  .top{
+    background:
+      radial-gradient(900px 340px at 88% -10%, rgba(34,211,238,.28), transparent 62%),
+      radial-gradient(700px 300px at 4% 108%, rgba(251,191,36,.22), transparent 60%),
+      linear-gradient(160deg, #0a1738 0%, var(--navy) 55%, #03050c 100%);
+    color:#f1f7ff; border-bottom:3px solid #22d3ee;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:0 22px}
+  .top .wrap{padding-top:34px; padding-bottom:28px}
+  .brand{display:flex; align-items:center; gap:12px; margin-bottom:16px}
+  .brand svg{width:44px; height:44px; flex:none; filter:drop-shadow(0 4px 10px rgba(0,0,0,.45))}
+  .brand b{font-size:19px; letter-spacing:.14em; font-weight:800}
+  .brand span{font-size:12.5px; letter-spacing:.12em; color:#7dd3fc; text-transform:uppercase; margin-left:2px}
+  .top h1{font-size:clamp(22px,3.4vw,31px); line-height:1.32; margin:0 0 8px; font-weight:800; letter-spacing:-.01em}
+  .dates{color:#b9cbe8; font-size:14px; margin:0 0 20px}
+  .langs{display:flex; flex-wrap:wrap; gap:8px}
+  .langs a{
+    display:inline-block; padding:7px 16px; border-radius:999px; text-decoration:none;
+    font-size:14px; font-weight:700; color:#e0f2fe;
+    border:1.5px solid rgba(125,211,252,.45); background:rgba(14,165,233,.14);
+  }
+  .langs a:hover{background:rgba(14,165,233,.3); border-color:#7dd3fc}
+  main{padding:8px 0 10px}
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:30px 30px 26px; margin:26px 0; box-shadow:0 6px 22px rgba(15,35,80,.06);
+    scroll-margin-top:14px;
+  }
+  section h2{font-size:23px; margin:0 0 4px; letter-spacing:-.01em; display:flex; align-items:center; gap:10px}
+  section h2 .chip{
+    font-size:12px; letter-spacing:.1em; font-weight:800; color:#fff; background:#0ea5e9;
+    padding:3px 10px; border-radius:6px; text-transform:uppercase;
+  }
+  .lead{font-size:17px; color:var(--ink-soft); margin:8px 0 20px}
+  .summary{
+    background:linear-gradient(180deg,#f0f9ff,#ffffff); border:1px solid #c9e6fb;
+    border-left:5px solid var(--cyan); border-radius:12px; padding:16px 18px; margin:14px 0 22px;
+  }
+  .summary strong{color:var(--cyan-ink)}
+  h3{font-size:17.5px; margin:26px 0 6px; padding-top:2px}
+  h3 .num{
+    display:inline-block; min-width:26px; color:var(--cyan-ink); font-weight:800;
+  }
+  p{margin:6px 0 10px}
+  ul{margin:6px 0 10px; padding-left:22px}
+  li{margin:4px 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0 6px; font-size:15.5px}
+  th,td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
+  th{background:#eef4fc; font-weight:700; white-space:nowrap}
+  td.yes{color:#15803d; font-weight:700}
+  td.no{color:#b91c1c; font-weight:700}
+  .note{font-size:14.5px; color:var(--ink-soft); background:#f8fafc; border:1px solid var(--line);
+        border-radius:10px; padding:10px 14px; margin:12px 0}
+  .contact{
+    display:inline-block; font-size:17px; font-weight:800; color:#78350f; background:#fff7e6;
+    border:1.5px dashed #f59e0b; border-radius:10px; padding:8px 14px; margin-top:4px;
+  }
+  footer{border-top:1px solid var(--line); padding:22px 0 40px; color:var(--ink-soft); font-size:13.5px}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between}
+  footer a{color:var(--cyan-ink)}
+  @media (max-width:560px){
+    body{font-size:16px}
+    section{padding:22px 18px 20px; border-radius:14px}
+    th{white-space:normal}
+  }
+  @media print{
+    body{background:#fff}
+    .top{background:#fff; color:#000; border-bottom:2px solid #000}
+    .top .dates,.brand span{color:#333}
+    .langs{display:none}
+    section{box-shadow:none; border:none; padding:0; margin:18px 0; break-inside:avoid-page}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M21.5 83.2 L21.1 75.8 L15.6 41 L32.8 51.2 L35.9 26.6 L50 57.8 L64.1 26.6 L67.2 51.2 L84.4 41 L78.9 75.8 L78.5 83.2 Z" fill="#fbbf24" stroke="#2a1203" stroke-width="4.2" stroke-linejoin="round"/>
+        <rect x="18" y="73" width="64" height="13.5" rx="3" fill="#f59e0b" stroke="#2a1203" stroke-width="4.2"/>
+        <circle cx="31" cy="80" r="2.6" fill="#7df0ff" stroke="#2a1203" stroke-width="1.4"/>
+        <circle cx="50" cy="80" r="2.9" fill="#f43f9d" stroke="#2a1203" stroke-width="1.4"/>
+        <circle cx="69" cy="80" r="2.6" fill="#7df0ff" stroke="#2a1203" stroke-width="1.4"/>
+        <path d="M56.6 12.1 L38.7 44.9 L48 44.9 L42.2 71.9 L63.3 39.1 L53.5 39.1 L62.5 12.1 Z" fill="#22d3ee" stroke="#062033" stroke-width="3.6" stroke-linejoin="round"/>
+      </svg>
+      <b>STREET JIN</b><span>Privacy Policy</span>
+    </div>
+    <h1>개인정보처리방침 · Privacy Policy · Chính sách quyền riêng tư</h1>
+    <p class="dates">시행일 Effective 2026-12-31 · 최종 수정 Last updated 2026-12-31 · Hiệu lực 2026-12-31</p>
+    <nav class="langs">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+      <a href="#vi">Tiếng Việt</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============================ 한국어 ============================ -->
+<section id="ko" lang="ko">
+  <h2><span class="chip">KO</span>개인정보처리방침</h2>
+  <p class="lead">스트리트 진(STREET JIN, 이하 “본 게임”)은 이용자의 기기에서만 실행되는 오프라인 게임입니다. 본 게임은 어떠한 개인정보도 수집·전송·공유하지 않으며, 계정이나 로그인이 필요하지 않습니다. 광고, 추적(분석) 도구, 실제 금액 결제 기능도 없습니다.</p>
+
+  <div class="summary">
+    <strong>한눈에 보기</strong> — 본 게임은 개인정보를 수집하지 않습니다. 게임 진행 상황은 이용자 기기 안에만 저장됩니다.
+  </div>
+
+  <table>
+    <tbody>
+      <tr><th>개인정보 수집</th><td class="no">없음</td></tr>
+      <tr><th>계정 · 로그인</th><td class="no">없음</td></tr>
+      <tr><th>광고</th><td class="no">없음</td></tr>
+      <tr><th>추적 · 분석 도구</th><td class="no">없음</td></tr>
+      <tr><th>실제 금액 결제(인앱 구매)</th><td class="no">없음 (게임 내 가상 재화만 사용)</td></tr>
+      <tr><th>서버 전송</th><td class="no">없음</td></tr>
+      <tr><th>기기 내 저장</th><td>게임 진행 상황과 설정만 저장 (기기 로컬 저장소)</td></tr>
+      <tr><th>개인정보 관련 권한 요청</th><td class="no">없음</td></tr>
+    </tbody>
+  </table>
+
+  <h3><span class="num">1.</span> 수집하는 개인정보</h3>
+  <p>본 게임은 개인정보를 일절 수집하지 않습니다. 성명, 이메일 주소, 전화번호, 위치 정보, 연락처, 사진, 기기 식별자, 광고 ID 등 어떤 정보도 요청하거나 수집하지 않습니다. 계정을 만들거나 로그인하는 절차가 없습니다.</p>
+
+  <h3><span class="num">2.</span> 기기에만 저장되는 정보</h3>
+  <ul>
+    <li>게임 진행 상황(트로피, 코인·젬 등 게임 내 재화, 파이터 레벨과 장비, 보유 스킨, 미션·업적 기록)과 설정(언어, 사운드 등)이 이용자 기기의 앱 저장 공간(localStorage)에만 저장됩니다.</li>
+    <li>이 정보는 기기를 떠나지 않으며 운영자나 제3자에게 전송되지 않습니다. 서버에 백업되지 않으므로, 앱을 삭제하거나 기기를 바꾸면 진행 상황이 사라집니다.</li>
+    <li>이용자는 기기의 <b>[설정 &gt; 애플리케이션 &gt; 스트리트 진 &gt; 저장공간 &gt; 데이터 삭제]</b> 또는 앱 삭제를 통해 언제든 저장된 정보를 지울 수 있습니다.</li>
+  </ul>
+
+  <h3><span class="num">3.</span> 네트워크 통신</h3>
+  <ul>
+    <li>본 게임은 온라인 서버와 통신하지 않으며, 실행에 인터넷 연결이 필요하지 않습니다.</li>
+    <li>광고, 분석(애널리틱스), 충돌 보고, 소셜 로그인 등 제3자 서비스나 SDK를 포함하지 않습니다.</li>
+  </ul>
+  <p class="note">참고: Google Play와 Android 운영체제가 플랫폼 차원에서 수집하는 정보(예: Android Vitals의 비정상 종료·ANR 보고)는 Google의 개인정보처리방침을 따르며, 본 게임의 개발자는 이에 접근하지 않습니다.</p>
+
+  <h3><span class="num">4.</span> 결제 및 가상 재화</h3>
+  <ul>
+    <li>본 게임에는 실제 금액을 결제하는 기능(인앱 구매)이 없습니다.</li>
+    <li>코인·젬과 스킨·시즌 패스 등은 게임 안에서만 사용하는 가상 재화·가상 아이템으로, 실제 화폐 가치가 없으며 현금 환전·양도·환불의 대상이 아닙니다.</li>
+  </ul>
+
+  <h3><span class="num">5.</span> 아동의 개인정보</h3>
+  <p>본 게임은 아동을 포함해 누구의 개인정보도 수집하지 않습니다. 따라서 개인정보의 수집·이용에 대한 동의 절차가 필요하지 않습니다.</p>
+
+  <h3><span class="num">6.</span> 앱 권한</h3>
+  <p>본 게임은 연락처, 위치, 카메라, 마이크, 사진·파일, 알림 등 개인정보와 관련된 기기 권한을 요청하지 않습니다.</p>
+  <p class="note">앱 패키지에는 웹 기술 기반 앱 프레임워크가 기본으로 넣는 “인터넷” 권한이 선언되어 있지만, 3항과 같이 본 게임은 어떤 서버와도 통신하지 않습니다.</p>
+
+  <h3><span class="num">7.</span> 방침의 변경</h3>
+  <p>이 방침의 내용이 바뀌면 이 페이지에 개정 내용을 게시하고 위의 시행일을 갱신합니다. 중요한 변경이 있는 경우 앱 업데이트 안내에 함께 알립니다.</p>
+
+  <h3><span class="num">8.</span> 문의</h3>
+  <p>개인정보와 관련한 문의는 아래 주소로 보내 주시면 확인 후 답변드립니다.</p>
+  <p><span class="contact"><a href="mailto:uiseokjeongvn@gmail.com" style="color:inherit;text-decoration:none">uiseokjeongvn@gmail.com</a></span></p>
+</section>
+
+<!-- ============================ ENGLISH ============================ -->
+<section id="en" lang="en">
+  <h2><span class="chip">EN</span>Privacy Policy</h2>
+  <p class="lead">STREET JIN (“the Game”) is an offline game that runs entirely on your device. The Game does not collect, transmit, or share any personal information, and there is no account or login. It has no ads, no tracking or analytics tools, and no real-money payment features.</p>
+
+  <div class="summary">
+    <strong>At a glance</strong> — The Game collects no personal data. Your game progress is stored only on your own device.
+  </div>
+
+  <table>
+    <tbody>
+      <tr><th>Personal data collected</th><td class="no">None</td></tr>
+      <tr><th>Account / login</th><td class="no">None</td></tr>
+      <tr><th>Ads</th><td class="no">None</td></tr>
+      <tr><th>Tracking / analytics</th><td class="no">None</td></tr>
+      <tr><th>Real-money payments (in-app purchases)</th><td class="no">None (in-game virtual currency only)</td></tr>
+      <tr><th>Data sent to servers</th><td class="no">None</td></tr>
+      <tr><th>Stored on device</th><td>Game progress and settings only (local device storage)</td></tr>
+      <tr><th>Personal-data permissions requested</th><td class="no">None</td></tr>
+    </tbody>
+  </table>
+
+  <h3><span class="num">1.</span> Personal information we collect</h3>
+  <p>We collect no personal information at all. The Game does not request or collect your name, email address, phone number, location, contacts, photos, device identifiers, advertising ID, or any other data. There is no account creation or sign-in.</p>
+
+  <h3><span class="num">2.</span> Information stored only on your device</h3>
+  <ul>
+    <li>Game progress (trophies, in-game coins and gems, fighter levels and gear, unlocked skins, mission and achievement records) and settings (language, sound, etc.) are stored only in your device’s local app storage (localStorage).</li>
+    <li>This information never leaves your device and is not sent to the developer or any third party. It is not backed up on a server, so it is lost if you uninstall the app or change devices.</li>
+    <li>You can delete it at any time from your device: <b>Settings &gt; Apps &gt; STREET JIN &gt; Storage &gt; Clear data</b>, or by uninstalling the app.</li>
+  </ul>
+
+  <h3><span class="num">3.</span> Network communication</h3>
+  <ul>
+    <li>The Game does not communicate with any online server and does not need an internet connection to run.</li>
+    <li>It contains no ads, analytics, crash reporting, social login, or other third-party services or SDKs.</li>
+  </ul>
+  <p class="note">Note: information that Google Play and the Android operating system collect at platform level (for example, Android Vitals crash and ANR reports) is governed by Google’s Privacy Policy; the developer does not access that data.</p>
+
+  <h3><span class="num">4.</span> Payments and virtual currency</h3>
+  <ul>
+    <li>The Game has no real-money payment features (no in-app purchases).</li>
+    <li>Coins, gems, skins, and the season pass are virtual currency and virtual items used only inside the Game. They have no real-world monetary value and cannot be exchanged for cash, transferred, or refunded.</li>
+  </ul>
+
+  <h3><span class="num">5.</span> Children’s privacy</h3>
+  <p>The Game does not collect personal information from anyone, including children. Because no personal data is collected, no consent procedure for the collection or use of personal information is required.</p>
+
+  <h3><span class="num">6.</span> App permissions</h3>
+  <p>The Game does not request any personal-data-related device permissions such as contacts, location, camera, microphone, photos/files, or notifications.</p>
+  <p class="note">The app package declares the “Internet” permission that the web-based app framework adds by default. As stated in section 3, however, the Game never communicates with any server.</p>
+
+  <h3><span class="num">7.</span> Changes to this policy</h3>
+  <p>If this policy changes, we will post the revised text on this page and update the effective date above. Material changes will also be noted in the app update description.</p>
+
+  <h3><span class="num">8.</span> Contact</h3>
+  <p>For any privacy-related question, please email us at the address below and we will reply after reviewing it.</p>
+  <p><span class="contact"><a href="mailto:uiseokjeongvn@gmail.com" style="color:inherit;text-decoration:none">uiseokjeongvn@gmail.com</a></span></p>
+</section>
+
+<!-- ============================ TIẾNG VIỆT ============================ -->
+<section id="vi" lang="vi">
+  <h2><span class="chip">VI</span>Chính sách quyền riêng tư</h2>
+  <p class="lead">STREET JIN (“Trò chơi”) là trò chơi ngoại tuyến chạy hoàn toàn trên thiết bị của bạn. Trò chơi không thu thập, truyền hay chia sẻ bất kỳ thông tin cá nhân nào, và không có tài khoản hay đăng nhập. Trò chơi không có quảng cáo, không có công cụ theo dõi/phân tích và không có tính năng thanh toán bằng tiền thật.</p>
+
+  <div class="summary">
+    <strong>Tóm tắt</strong> — Trò chơi không thu thập dữ liệu cá nhân. Tiến trình chơi chỉ được lưu trên chính thiết bị của bạn.
+  </div>
+
+  <table>
+    <tbody>
+      <tr><th>Dữ liệu cá nhân thu thập</th><td class="no">Không có</td></tr>
+      <tr><th>Tài khoản / đăng nhập</th><td class="no">Không có</td></tr>
+      <tr><th>Quảng cáo</th><td class="no">Không có</td></tr>
+      <tr><th>Theo dõi / phân tích</th><td class="no">Không có</td></tr>
+      <tr><th>Thanh toán bằng tiền thật (mua hàng trong ứng dụng)</th><td class="no">Không có (chỉ dùng tiền ảo trong game)</td></tr>
+      <tr><th>Dữ liệu gửi lên máy chủ</th><td class="no">Không có</td></tr>
+      <tr><th>Dữ liệu lưu trên thiết bị</th><td>Chỉ tiến trình chơi và cài đặt (bộ nhớ cục bộ của thiết bị)</td></tr>
+      <tr><th>Quyền liên quan đến dữ liệu cá nhân</th><td class="no">Không yêu cầu</td></tr>
+    </tbody>
+  </table>
+
+  <h3><span class="num">1.</span> Thông tin cá nhân chúng tôi thu thập</h3>
+  <p>Chúng tôi hoàn toàn không thu thập thông tin cá nhân. Trò chơi không yêu cầu hay thu thập họ tên, địa chỉ email, số điện thoại, vị trí, danh bạ, ảnh, mã định danh thiết bị, ID quảng cáo hoặc bất kỳ dữ liệu nào khác. Không có thủ tục tạo tài khoản hay đăng nhập.</p>
+
+  <h3><span class="num">2.</span> Thông tin chỉ được lưu trên thiết bị của bạn</h3>
+  <ul>
+    <li>Tiến trình chơi (cúp, xu và ngọc trong game, cấp độ và trang bị của đấu sĩ, trang phục đã mở khóa, thành tích, nhiệm vụ) và cài đặt (ngôn ngữ, âm thanh…) chỉ được lưu trong bộ nhớ cục bộ của ứng dụng trên thiết bị (localStorage).</li>
+    <li>Thông tin này không rời khỏi thiết bị và không được gửi cho nhà phát triển hay bất kỳ bên thứ ba nào. Dữ liệu không được sao lưu trên máy chủ nên sẽ mất khi bạn gỡ cài đặt ứng dụng hoặc đổi thiết bị.</li>
+    <li>Bạn có thể xóa dữ liệu bất cứ lúc nào trên thiết bị: <b>Cài đặt &gt; Ứng dụng &gt; STREET JIN &gt; Bộ nhớ &gt; Xóa dữ liệu</b>, hoặc gỡ cài đặt ứng dụng.</li>
+  </ul>
+
+  <h3><span class="num">3.</span> Kết nối mạng</h3>
+  <ul>
+    <li>Trò chơi không kết nối với bất kỳ máy chủ trực tuyến nào và không cần Internet để chạy.</li>
+    <li>Trò chơi không chứa quảng cáo, công cụ phân tích, báo cáo sự cố, đăng nhập mạng xã hội hay bất kỳ dịch vụ, SDK bên thứ ba nào.</li>
+  </ul>
+  <p class="note">Lưu ý: thông tin mà Google Play và hệ điều hành Android thu thập ở cấp nền tảng (ví dụ báo cáo sự cố và ANR của Android Vitals) do Chính sách quyền riêng tư của Google điều chỉnh; nhà phát triển không truy cập dữ liệu đó.</p>
+
+  <h3><span class="num">4.</span> Thanh toán và tiền ảo</h3>
+  <ul>
+    <li>Trò chơi không có tính năng thanh toán bằng tiền thật (không có mua hàng trong ứng dụng).</li>
+    <li>Xu, ngọc, trang phục và thẻ mùa là tiền ảo, vật phẩm ảo chỉ dùng trong trò chơi. Chúng không có giá trị quy đổi ra tiền thật và không thể đổi thành tiền mặt, chuyển nhượng hay hoàn tiền.</li>
+  </ul>
+
+  <h3><span class="num">5.</span> Quyền riêng tư của trẻ em</h3>
+  <p>Trò chơi không thu thập thông tin cá nhân của bất kỳ ai, kể cả trẻ em. Vì không thu thập dữ liệu cá nhân nên không cần thủ tục xin đồng ý cho việc thu thập, sử dụng thông tin cá nhân.</p>
+
+  <h3><span class="num">6.</span> Quyền của ứng dụng</h3>
+  <p>Trò chơi không yêu cầu quyền thiết bị nào liên quan đến dữ liệu cá nhân như danh bạ, vị trí, máy ảnh, micrô, ảnh/tệp hay thông báo.</p>
+  <p class="note">Gói ứng dụng có khai báo quyền “Internet” mà khung ứng dụng web mặc định thêm vào. Tuy nhiên, như mục 3 nêu rõ, Trò chơi không bao giờ kết nối với bất kỳ máy chủ nào.</p>
+
+  <h3><span class="num">7.</span> Thay đổi chính sách</h3>
+  <p>Nếu chính sách này thay đổi, chúng tôi sẽ đăng nội dung sửa đổi trên trang này và cập nhật ngày hiệu lực ở trên. Các thay đổi quan trọng cũng sẽ được ghi trong mô tả cập nhật ứng dụng.</p>
+
+  <h3><span class="num">8.</span> Liên hệ</h3>
+  <p>Mọi câu hỏi liên quan đến quyền riêng tư, vui lòng gửi email đến địa chỉ dưới đây; chúng tôi sẽ xem xét và trả lời.</p>
+  <p><span class="contact"><a href="mailto:uiseokjeongvn@gmail.com" style="color:inherit;text-decoration:none">uiseokjeongvn@gmail.com</a></span></p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 STREET JIN. All rights reserved.</span>
+    <span><a href="#ko">한국어</a> · <a href="#en">English</a> · <a href="#vi">Tiếng Việt</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
