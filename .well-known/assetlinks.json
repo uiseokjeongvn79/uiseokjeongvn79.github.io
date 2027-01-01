@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.streetjin.game",
+        "sha256_cert_fingerprints": ["42:BF:8C:BF:E8:49:FA:C0:E5:88:B1:F4:1E:A3:BF:06:11:A0:49:F8:94:F1:E2:6A:68:A2:7D:F0:FB:56:BD:D5"]
+      }
+    }]
